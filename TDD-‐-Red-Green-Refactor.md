@@ -42,6 +42,9 @@ TDD is built around a tight, repeating loop:
 
 You repeat this cycle dozens or hundreds of times while building a system.
 
+Also read here for an authoritative reference: https://martinfowler.com/bliki/TestDrivenDevelopment.html
+
+
 ---
 
 ## 🔴 Step 1: Red — Write a Failing Test
